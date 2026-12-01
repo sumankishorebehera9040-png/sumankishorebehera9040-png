@@ -1,154 +1,232 @@
-<!--
-  ═════════════════════════════════════════════════════════════════
-   SUMAN KISHORE BEHERA · Professional Profile README
-   Target audience: VLSI recruiters, semiconductor hiring managers
-   Last reviewed: <YYYY-MM-DD>
-  ═════════════════════════════════════════════════════════════════
--->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Suman Kishore Behera — VLSI Fresher. Four views of VLSI design: schematic, layout, wafer, timing." width="100%">
+  <img src="./dark.svg" alt="Suman Kishore Behera — Aspiring RTL Design Engineer" width="100%">
 </picture>
 
 <h1 align="center">Suman Kishore Behera</h1>
 
 <p align="center">
-  <strong>VLSI Fresher</strong> · RTL Design · Digital Design · CMOS Fundamentals
+  <strong>Aspiring VLSI / RTL Design Engineer</strong><br>
+  Digital Design · Verilog HDL · CMOS Fundamentals
 </p>
 
 <p align="center">
   <a href="https://github.com/sumankishorebehera9040-png">GitHub</a> ·
   <a href="https://www.linkedin.com/in/suman-behera-877b22432/">LinkedIn</a> ·
-  <a href="mailto:your.email@example.com">Email</a>
+  <a href="mailto:sumankishorebehere9040@gmail.com">Email</a>
 </p>
 
 ---
 
-## Professional Summary
+## 👨‍💻 Professional Summary
 
-VLSI fresher with a structured foundation in digital logic, combinational and sequential circuit design, and CMOS fundamentals. Currently building proficiency in Verilog HDL, RTL design, and the VLSI design flow through self-directed study and hands-on projects.
+Electronics Engineering student building a career in VLSI and RTL design, with a strong interest in digital logic, processor architecture, and semiconductor hardware.
 
-Seeking an entry-level RTL Design, Digital Design, or Design Verification role in the semiconductor industry where I can contribute to real silicon development while continuing to grow under experienced engineering mentorship.
+Developing practical skills through Verilog HDL projects, simulation, testbench development, and RTL analysis.
 
-**Key attributes:** disciplined learner · methodical problem-solver · comfortable with structured technical documentation · committed to correctness over velocity.
+Interested in entry-level **RTL Design, Digital Design, and Design Verification** opportunities where I can contribute to hardware development, learn from experienced engineers, and grow toward designing reliable digital systems.
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-| Category | Technologies |
+| Category | Skills |
 |:--|:--|
-| **Hardware Description Languages** | Verilog HDL *(learning)* · SystemVerilog *(learning)* |
-| **Digital Design** | Combinational logic · Sequential logic · FSM design · Number systems |
-| **Device Fundamentals** | CMOS transistor operation · Inverter behavior · Basic process flow |
-| **VLSI Design Flow** | RTL design · Simulation · Testbench methodology · Synthesis *(learning)* |
-| **Programming Languages** | C · Python |
-| **Operating Systems** | Linux (Ubuntu) |
-| **Version Control** | Git · GitHub |
-| **Development Environment** | VS Code · Linux terminal |
-
-> **Status legend:** *(learning)* = active study, coursework in progress. All other skills are at working level from completed study.
+| **HDL** | Verilog HDL · SystemVerilog (learning) |
+| **Digital Design** | Combinational Logic · Sequential Logic · FSMs · Counters · Shift Registers |
+| **RTL & Verification** | RTL Coding · Simulation · Testbench Writing · Waveform Analysis |
+| **CMOS** | CMOS Fundamentals · MOSFET Operation |
+| **Computer Architecture** | Processor Fundamentals · Datapath · Pipelining |
+| **EDA Tools** | Xilinx Vivado · Icarus Verilog · GTKWave |
+| **Programming** | C · C++ · Python |
+| **Development** | VS Code · Git · GitHub · Linux / Ubuntu |
 
 ---
 
-## Education
+## 🎓 Education
 
-> 🚧 **Replace this section with your actual details.**
+**B.Tech — Electronics Engineering**
 
-| Degree | Institution | Duration |
-|:--|:--|:--|
-| **B.Tech — Electronics & Communication Engineering** *(or your branch)* | *<University Name>* | *<Start Year> – <End Year> (expected)* |
+Balasore College of Engineering and Technology (BCET), Odisha
 
-**Relevant coursework**
-Digital Electronics · VLSI Design · Microprocessors & Microcontrollers · Analog Electronics · Signals & Systems · Digital Communication
+Expected Graduation: **2027**
 
----
+Relevant Coursework:
 
-## Learning Roadmap
-
-Structured progress across the standard VLSI design flow. Updated as study advances.
-
-| Area | Status | Notes |
-|:--|:--:|:--|
-| Digital logic & number systems | 🟢 Working | Boolean algebra, K-maps, combinational design |
-| Sequential logic & FSM | 🟢 Working | Counters, shift registers, state machines |
-| CMOS fundamentals | 🟡 Learning | Transistor operation, inverter, basic gates |
-| Verilog HDL | 🟡 Learning | Module syntax, always blocks, procedural constructs |
-| Testbench design | 🟡 Learning | Stimulus generation, waveform checking |
-| Synthesis | 🟡 Learning | RTL → gate-level mapping, basic constraints |
-| Static Timing Analysis | ⚪ Upcoming | Setup, hold, slack, timing closure |
-| Physical Design | ⚪ Upcoming | Floorplan, placement, routing |
-| Design for Test (DFT) | ⚪ Upcoming | Scan chains, ATPG |
-| UVM Verification | ⚪ Upcoming | Class-based verification methodology |
-
-> 🟢 Working-level · 🟡 Learning (active study) · ⚪ Upcoming (not yet started)
+- Digital Electronics
+- VLSI Design
+- Microprocessors & Microcontrollers
+- Signals & Systems
+- Computer Architecture
+- Digital Circuit Design
 
 ---
 
-## Projects
+## 🚀 RTL Design Projects
 
-> 🚧 **This section will be updated as projects are completed.** Recommended structure below.
+### 1. 8-bit Barrel Shifter
 
-<!--
-  TEMPLATE — copy this block for each project:
+RTL implementation of an 8-bit barrel shifter for efficient shift operations.
 
-### <Project Title>
-**Tech:** Verilog · SystemVerilog · <tool> · **Status:** ✅ Complete / 🟡 In progress
+**Technologies:** Verilog HDL
 
-**Problem:** What real design problem does it solve?
-**Approach:** How was it designed? (architecture, choice of technique)
-**Result:** What works? Any verification done?
-**Repo:** [link](https://github.com/sumankishorebehera9040-png)
+[View Repository](https://github.com/sumankishorebehera9040-png/8bit-barrel-shifter)
 
--->
+### 2. Traffic Light Controller FSM
 
-*No project repositories published yet. Currently building foundational RTL designs and will publish them here as they reach a presentable state.*
+Finite-state-machine based traffic signal controller using digital control logic.
+
+**Technologies:** Verilog HDL · FSM Design
+
+[View Repository](https://github.com/sumankishorebehera9040-png/traffic-light-controller-fsm)
+
+### 3. UART Transmitter
+
+RTL implementation of a serial data transmitter using UART communication principles.
+
+**Technologies:** Verilog HDL · Serial Communication
+
+[View Repository](https://github.com/sumankishorebehera9040-png/uart-transmitter-verilog)
+
+### 4. Synchronous FIFO
+
+Synchronous first-in, first-out buffer for temporary data storage.
+
+**Technologies:** Verilog HDL · Memory Design
+
+[View Repository](https://github.com/sumankishorebehera9040-png/synchronous-fifo-verilog)
+
+### 5. 1011 Sequence Detector
+
+FSM-based serial pattern detector for detecting the binary sequence 1011.
+
+**Technologies:** Verilog HDL · FSM
+
+[View Repository](https://github.com/sumankishorebehera9040-png/fsm-1011-sequence-detector)
+
+### 6. Booth Multiplier
+
+RTL arithmetic design implementing Booth multiplication principles.
+
+**Technologies:** Verilog HDL · Arithmetic Design
+
+[View Repository](https://github.com/sumankishorebehera9040-png/booth-multiplier-verilog)
+
+### 7. SPI Master
+
+Serial Peripheral Interface master RTL project.
+
+**Technologies:** Verilog HDL · SPI Protocol
+
+[View Repository](https://github.com/sumankishorebehera9040-png/spi-master-verilog)
+
+### 8. Single-Port RAM
+
+RTL model of a single-port memory block.
+
+**Technologies:** Verilog HDL · Memory Design
+
+[View Repository](https://github.com/sumankishorebehera9040-png/single-port-ram-verilog)
+
+### 9. PWM Generator
+
+Pulse-width modulation signal generator using digital logic.
+
+**Technologies:** Verilog HDL · Counters
+
+[View Repository](https://github.com/sumankishorebehera9040-png/pwm-generator-verilog)
+
+### 10. Clock Divider
+
+RTL clock-divider design for generating a divided clock signal.
+
+**Technologies:** Verilog HDL · Sequential Logic
+
+[View Repository](https://github.com/sumankishorebehera9040-png/clock-divider-verilog)
+
+### 11. Vending Machine FSM
+
+FSM-based vending machine controller using state transitions.
+
+**Technologies:** Verilog HDL · FSM Design
+
+[View Repository](https://github.com/sumankishorebehera9040-png/vending-machine-fsm-verilog)
+
+### 12. Switch Debouncer
+
+Digital input debouncing logic for reducing unwanted switch transitions.
+
+**Technologies:** Verilog HDL · Digital Design
+
+[View Repository](https://github.com/sumankishorebehera9040-png/switch-debouncer-verilog)
 
 ---
 
-## Certifications & Courses
+## 📚 Learning Roadmap
 
-> 🚧 **Add certifications and courses as you complete them.**
-
-| Certification / Course | Provider | Year |
-|:--|:--|:--|
-| *(e.g., "Digital Design with Verilog" — NPTEL)* | *<Provider>* | *<Year>* |
-| *(e.g., "VLSI Design Flow" — Coursera)* | *<Provider>* | *<Year>* |
-
----
-
-## Areas of Interest
-
-- **Primary:** RTL Design · Digital Design · Design Verification
-- **Secondary:** Static Timing Analysis · Low-Power Design
-- **Long-term:** SoC architecture · Hardware-software co-design
+| Topic | Current Level |
+|:--|:--:|
+| Digital Electronics | Intermediate |
+| Verilog HDL | Intermediate |
+| SystemVerilog | Beginner |
+| CMOS / MOSFET | Beginner |
+| Computer Architecture | Intermediate |
+| Static Timing Analysis | Beginner |
+| Synthesis | Learning |
+| Physical Design | Exploring |
+| Design Verification | Learning |
 
 ---
 
-## Availability
+## 🎯 Areas of Interest
+
+- RTL Design
+- Digital Design
+- Design Verification
+- CPU and GPU Architecture
+- RISC-V Processor Design
+- AI Accelerator Hardware
+- CMOS Design
+- Static Timing Analysis
+- SoC Design
+
+---
+
+## 🔭 Currently
+
+- Developing Verilog RTL projects.
+- Practicing simulation and testbench development.
+- Learning CMOS transistor fundamentals.
+- Improving digital design and computer architecture knowledge.
+- Preparing for entry-level VLSI opportunities.
+
+---
+
+## 💼 Career Interests
 
 | | |
 |:--|:--|
-| **Seeking** | Full-time entry-level roles · Internships |
-| **Open to roles in** | RTL Design · Digital Design · Verification · SoC |
-| **Location preference** | India · Open to relocation |
-| **Availability** | Immediate (fresher) |
-| **Work authorization** | India |
+| **Target Roles** | RTL Design Engineer · Digital Design Engineer · Design Verification Engineer |
+| **Opportunity Type** | Entry-level Jobs · Relevant Internships |
+| **Preferred Region** | India |
+| **Relocation** | Open to suitable opportunities |
 
 ---
 
-## Contact
+## 📫 Connect With Me
 
-| Channel | Details |
-|:--|:--|
-| **Email** | *your.email@example.com* |
-| **LinkedIn** | [suman-behera-877b22432](https://www.linkedin.com/in/suman-behera-877b22432/) |
-| **GitHub** | [sumankishorebehera9040-png](https://github.com/sumankishorebehera9040-png) |
-| **Location** | India |
-
-*Résumé available on request · References available on request.*
+<p align="center">
+  <a href="https://github.com/sumankishorebehera9040-png">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile">
+  </a>
+  <a href="https://www.linkedin.com/in/suman-behera-877b22432/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn Profile">
+  </a>
+  <a href="mailto:sumankishorebehere9040@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
+</p>
 
 ---
 
@@ -157,5 +235,5 @@ Structured progress across the standard VLSI design flow. Updated as study advan
 </p>
 
 <p align="center">
-  <sub>Last updated: <YYYY-MM-DD></sub>
+  <sub>Last updated: December 2026</sub>
 </p>
